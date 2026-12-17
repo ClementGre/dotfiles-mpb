@@ -135,3 +135,6 @@ export PATH="$PATH:/Applications/microchip/xc8/v3.00/bin"
 
 # libpq
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+
+# adb / android
+export PATH="$PATH:$HOME/Library/Android/sdk/platform-tools"

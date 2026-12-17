@@ -82,6 +82,7 @@
             just
             libpq # Postgres client
             git-lfs # Git with remote storage for large files
+            github-cli
 
             openconnect # Cisco AnyConnect client
             vpn-slice # easy and secure split-tunnel VPN setup
